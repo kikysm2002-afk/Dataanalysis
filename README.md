@@ -30,7 +30,7 @@ Streamlit을 활용한 대시보드 형태로 구현하여, 사용자가 데이�
 ---
 
 ## 시연 동영상
-- [시장 데이터 분석 대시보드 시연](https://www.youtube.com/)  
+- [시장 데이터 분석 대시보드 시연](https://youtu.be/PM4qjcOMCBw)  
 ※ 위 링크를 실제 시연 영상 링크로 교체하세요.
 
 ---
@@ -45,5 +45,4 @@ Streamlit을 활용한 대시보드 형태로 구현하여, 사용자가 데이�
 - 프로젝트 참고 자료: [Python Data Analysis](https://pandas.pydata.org/)  
 - Plotly 공식 사이트: [Plotly](https://plotly.com/python/)  
 - Streamlit 공식 사이트: [Streamlit](https://streamlit.io/)
-
 ---
